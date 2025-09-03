@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-s" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Produtos | Artesanato de Belém</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          ><i class="bi bi-palette-fill"></i> Artesanato de Belém</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="produtos.html">Produtos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="row text-center mb-4">
+        <div class="col-12">
+          <h1>Nossos Produtos</h1>
+          <p class="lead">Arte que brota da floresta.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="imagens/vaso-marajoara.jpg" class="card-img-top" alt="Vaso Marajoara"/>
+            <div class="card-body text-center">
+              <h5 class="card-title">Vaso de Cerâmica Marajoara</h5>
+              <p class="card-text"><strong>R$ 180,00</strong></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                data-name="Vaso de Cerâmica Marajoara"
+                data-price="R$ 180,00"
+                data-img="imagens/vaso-marajoara.jpg" data-desc="Vaso artesanal feito com argila da ilha de Marajó, com grafismos tradicionais que representam a fauna e flora amazônica. Perfeito para decoração de interiores.">
+                Ver Detalhes
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="imagens/colar-acai.jpg" class="card-img-top" alt="Colar de Sementes"/>
+            <div class="card-body text-center">
+              <h5 class="card-title">Colar de Sementes de Açaí</h5>
+              <p class="card-text"><strong>R$ 45,00</strong></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                data-name="Colar de Sementes de Açaí"
+                data-price="R$ 45,00"
+                data-img="imagens/colar-acai.jpg" data-desc="Biojoia feita com sementes de açaí tingidas naturalmente. Uma peça leve, colorida e sustentável que representa a beleza da floresta.">
+                Ver Detalhes
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="imagens/cesta-tucuma.jpg" class="card-img-top" alt="Cesta de Palha"/>
+            <div class="card-body text-center">
+              <h5 class="card-title">Cesta de Palha de Tucumã</h5>
+              <p class="card-text"><strong>R$ 90,00</strong></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                data-name="Cesta de Palha de Tucumã"
+                data-price="R$ 90,00"
+                data-img="imagens/cesta-tucuma.jpg" data-desc="Cesta trançada a mão por artesãs ribeirinhas, utilizando a fibra resistente da palmeira de tucumã. Ideal para organização e decoração.">
+                Ver Detalhes
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 product-card">
+              <img src="imagens/cuia-tacaca.jpg" class="card-img-top" alt="Cuia de Tacacá"/>
+              <div class="card-body text-center">
+                <h5 class="card-title">Cuia de Tacacá Pintada</h5>
+                <p class="card-text"><strong>R$ 35,00</strong></p>
+                <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                  data-name="Cuia de Tacacá Pintada"
+                  data-price="R$ 35,00"
+                  data-img="imagens/cuia-tacaca.jpg"
+                  data-desc="Cuia tradicional feita do fruto da cuieira, pintada à mão com motivos amazônicos. Essencial para saborear o autêntico tacacá.">
+                  Ver Detalhes
+                </button>
+              </div>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="card h-100 product-card">
+              <img src="imagens/brinco-penas.jpg" class="card-img-top" alt="Brinco de Pena"/>
+              <div class="card-body text-center">
+                <h5 class="card-title">Brinco de Penas e Sementes</h5>
+                <p class="card-text"><strong>R$ 55,00</strong></p>
+                <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                  data-name="Brinco de Penas e Sementes"
+                  data-price="R$ 55,00"
+                  data-img="imagens/brinco-penas.jpg"
+                  data-desc="Brinco artesanal que combina a leveza das penas com a rusticidade das sementes locais. Uma peça de destaque que celebra a cultura indígena.">
+                  Ver Detalhes
+                </button>
+              </div>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="card h-100 product-card">
+              <img src="imagens/bolsa-juta.jpg" class="card-img-top" alt="Bolsa de Juta"/>
+              <div class="card-body text-center">
+                <h5 class="card-title">Bolsa de Fibra de Juta</h5>
+                <p class="card-text"><strong>R$ 120,00</strong></p>
+                <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#productModal"
+                  data-name="Bolsa de Fibra de Juta"
+                  data-price="R$ 120,00"
+                  data-img="imagens/bolsa-juta.jpg"
+                  data-desc="Bolsa espaçosa e durável, tecida com fibra de juta, uma planta nativa da Amazônia. Perfeita para o dia a dia, com um toque rústico e elegante.">
+                  Ver Detalhes
+                </button>
+              </div>
+            </div>
+          </div>
+
+      </div>
+    </div>
+
+    <div class="modal fade" id="productModal" tabindex="-1">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProductName">Nome do Produto</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6">
+                <img id="modalProductImg" src="" class="img-fluid rounded" alt="Imagem do Produto"/>
+              </div>
+              <div class="col-md-6">
+                <p id="modalProductDesc">Descrição detalhada do produto.</p>
+                <h4 id="modalProductPrice" class="text-success">R$ 0,00</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+          <p class="mb-2">&copy; 2025 Artesanato de Belém. Todos os direitos reservados.</p>
+          <div>
+            <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-whatsapp fs-4"></i></a>
+          </div>
+        </div>
+      </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

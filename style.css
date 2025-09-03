@@ -1,0 +1,56 @@
+body {
+  padding-top: 56px; 
+}
+
+
+.carousel-item img {
+  height: 85vh; 
+  object-fit: cover; 
+}
+
+
+.carousel-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: 1; 
+}
+
+
+.carousel-caption {
+  z-index: 2; 
+  bottom: 20%; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+}
+
+
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+
+footer a i:hover {
+  color: #198754 !important; 
+  transition: color 0.3s;
+}
+
+
+.page-header {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(../imagens/sobre-banner.jpg); 
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 0;
+}
